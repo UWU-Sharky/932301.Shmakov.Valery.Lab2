@@ -1,0 +1,30 @@
+* {
+    margin: 0px;
+    padding: 0px
+}
+
+h1 {
+    background-color: #EAEAEA;
+    height: 100px;
+    padding: 5px;
+}
+
+.column {
+    background-color: #C8FC98;
+    width: 200px;
+    padding: 5px;
+    line-height: 25px;
+    float: left;
+}
+
+.line {
+    margin-left: 215px;
+}
+
+footer {
+    background-color: black;
+    color: yellow;
+    clear:left;
+    padding: 10px;
+    text-align: center;
+}
