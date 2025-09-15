@@ -9,22 +9,24 @@ h1 {
     padding: 5px;
 }
 
-.column {
-    background-color: #C8FC98;
-    width: 200px;
-    padding: 5px;
-    line-height: 25px;
-    float: left;
+.grid-container {
+    display: grid;
+    grid-template-columns: 200px 1fr;
 }
 
 .line {
-    margin-left: 215px;
+    padding: 5px
+}
+
+.column{
+    background-color: #C8FC98;
+    padding: 5px;
+    line-height: 25px;
 }
 
 footer {
     background-color: black;
     color: yellow;
-    clear:left;
     padding: 10px;
     text-align: center;
 }

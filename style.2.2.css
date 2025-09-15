@@ -1,0 +1,39 @@
+* {
+    margin: 0px;
+    padding: 0px
+}
+
+h1 {
+    background-color: #EAEAEA;
+    height: 100px;
+    padding: 5px;
+}
+
+.grid-container {
+    display: grid;
+    grid-template-columns: 25% 1fr 200px;
+}
+
+.line {
+    padding: 5px;
+}
+
+.column-left{
+    background-color: #C8FC98;
+    padding: 5px;
+    line-height: 25px;
+    height: 40%;
+}
+
+.column-right{
+    background-color: #FFFF80;
+    padding: 5px;
+    line-height: 25px;
+}
+
+footer {
+    background-color: black;
+    color: yellow;
+    padding: 10px;
+    text-align: center;
+}

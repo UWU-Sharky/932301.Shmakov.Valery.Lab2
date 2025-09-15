@@ -1,0 +1,11 @@
+.grid-container {
+
+    display: grid;
+    gap: 10px;
+    grid-template-columns: 1fr 1fr 1fr;
+}
+
+.grid-element {
+    background-color: blue;
+    color: white;
+}
