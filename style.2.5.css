@@ -1,0 +1,27 @@
+*{
+    margin: 0px;
+    padding:0px;
+}
+
+.container {
+    display: grid;
+    place-items: center;
+
+}
+
+.first-block{
+    background-color: green;
+    height: auto;
+    width: 500px;
+    margin: 20px;
+    color:aliceblue;
+}
+
+.second-block{
+    background-color: blue;
+    color:aliceblue;
+    height: auto;
+    width: 500px;
+    border: 50px solid;
+    border-color: blue;
+}
