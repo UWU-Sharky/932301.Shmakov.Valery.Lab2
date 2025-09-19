@@ -1,0 +1,31 @@
+.flex-container
+{
+    display: flex;
+    border: 1px solid;
+    border-color: green;
+    background-color: aqua;
+    flex-wrap: wrap;
+}
+
+.block-1
+{
+        flex: 1;
+        margin-right: 5px;
+}
+
+.block-1 ul
+{
+    margin: 0;
+    padding: 10px 10px 10px 40px;
+    min-width: 100px;
+    background-color: bisque;
+}
+
+
+.block-2
+{
+    flex-basis: 100%;
+    max-width: 69%;
+    margin-left: auto;
+    background-color: darkgray;
+}

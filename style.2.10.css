@@ -1,0 +1,26 @@
+.flex-container
+{
+    display: flex;
+    position: relative;
+}
+
+.block
+{
+    flex-shrink: 0;
+}
+
+.block:nth-child(1)
+{
+    width: 200px;
+    height: 100px;
+    margin: 20px;
+    background-color: aquamarine;
+}
+
+.block:nth-child(2)
+{
+    position: absolute;
+    width: 100%;
+    top: 140px;
+    background-color: bisque;
+}

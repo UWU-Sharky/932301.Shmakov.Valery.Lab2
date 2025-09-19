@@ -1,0 +1,23 @@
+.flex-container
+{
+    display: flex;
+    justify-content: center;
+}
+
+.block
+{
+    background-color: blue;
+    color: white;
+    width: 600px;
+    flex-shrink: 0;
+    position: relative;
+
+}
+
+img
+{
+    float: right;
+    margin: 0 0 20px 20px;
+    height: auto;
+    shape-outside: margin-box;
+}

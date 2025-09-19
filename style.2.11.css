@@ -1,0 +1,13 @@
+.flex-container
+{
+    display: flex;
+    position: relative;
+    border: 1px solid;
+    border-color: green;
+    background-color: aqua;
+}
+
+img
+{
+   margin-left: auto;
+}
