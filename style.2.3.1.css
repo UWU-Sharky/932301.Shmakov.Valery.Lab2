@@ -1,11 +1,17 @@
-.grid-container {
+.flex-container 
+{
+    display: flex;
+    justify-content: center;
 
-    display: grid;
-    gap: 10px;
-    grid-template-columns: 1fr 1fr 1fr;
+
 }
 
-.grid-element {
+.flex-element 
+{
+    display: inline-flex;
     background-color: blue;
     color: white;
+    max-width: 600px;
+    flex-shrink: 0;
+
 }

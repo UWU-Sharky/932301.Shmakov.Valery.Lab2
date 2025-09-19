@@ -1,0 +1,21 @@
+.flex-container {
+    display: grid;
+    place-items: center;
+    overflow: hidden;
+}
+
+.first-block {
+    max-width: 500px;
+    margin: 20px;
+}
+
+.second-block {
+    max-width: 480px;
+    max-height: 480px;
+    border: 10px solid;
+    border-color: blue;
+}
+
+.text {
+    padding: 50px;
+}

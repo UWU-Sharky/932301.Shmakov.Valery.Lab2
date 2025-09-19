@@ -1,0 +1,13 @@
+.flex-container {
+
+    display: flex;
+    justify-content: center;
+
+}
+
+.flex-element {
+    display: inline-flex;
+    background-color: blue;
+    color: white;
+    max-width: 600px;
+}
